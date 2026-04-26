@@ -55,6 +55,13 @@ Thumbs.db
 .env
 .env.local
 
+# Secrets & Credentials
+secrets.toml
+.streamlit/secrets.toml
+credentials.json
+api_keys.json
+config/secrets.yaml
+
 # Misc
 .cache/
 *.log
