@@ -1,0 +1,53 @@
+##OPTIMIZATION
+Finding the best possible solution from a set of alternatives.
+
+#Types of Optimization:
+
+1.Linear Optimization:
+Used where the objective function and the constraints are linear.
+Two products A and B
+Maximize:
+Z=c1X1+c2X2
+subject to
+a1X1+a2X2<=b
+Z- Objective Function
+X1,X2-Decision Variables
+a1,a2,b-Constraints(resources)
+
+2.Nonlinear Optimization:
+Ex: Gradient Descent
+
+3.Integer Op(Integer Programming-IP)
+
+4.Dynamic Optimization:
+MDP(Markov Decision Process)
+state(s)=state
+action(a)=action taken in state s
+reward(R(s,a))=Immediate reward for taking action a
+
+Bellmans Equation
+V(s)=max a [R((s,a)+YV(s')]
+V(s)=Optimal Value function(maximum reward from state s)
+s'=next state after taking the action a
+Y=Discount factor(0<=Y<=1)
+V(s')= Value of the next state
+Types:
+a. Deterministic:
+Vt(s)=max at [R((st,at)+YVt(s')]
+b. Marcov Decission Process(Stocastic case)
+
+5.Stochastic Optimization:
+
+##Gradient Descent: 
+Used to minimize a function by iteratively updating its parameter in the direction of the negative gradient(steepest descent).
+It is mainly used for optimizing the cost function
+Steps:
+1.Initialize the parameters
+2.Compute Gradient
+3.Update the parameter
+4.Repeat until Convergence
+
+Types of GD:
+1.Batch GD
+2.Stochastic GD
+3.Mini_Batch GD

@@ -1,0 +1,15 @@
+.app-containers {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.body-sections {
+  display: flex;
+  flex: 1;
+}
+.main-contents {
+  width: 100%;
+  height: auto;
+}
+

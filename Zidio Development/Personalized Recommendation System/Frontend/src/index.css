@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:"Roboto", sans-serif;
+}
+
+body {
+  /* background: linear-gradient(135deg, #6e8efb, #a777e3, #f9a1bc, #fbc8d4); */
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}

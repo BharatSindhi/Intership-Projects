@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+__pycache__/
+
+.vscode/
+
+git rm --cached html_templetes.py
+git rm --cached images_handler.py
+git rm --cached pdf_handler.py
+
+models/
+
+
+llava/

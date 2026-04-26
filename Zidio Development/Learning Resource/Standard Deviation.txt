@@ -1,0 +1,15 @@
+#Standard Deviation
+data:2,4,6,8,10
+mean=6
+deviation from mean:(-4,-2,0,+2,+4)
+Square deviation: 16,4,0,4,16
+Variance=(16+4+0+4+16)/5=8
+Standard deviation=sqrt(8)~2.83
+
+1,3,7,8,9->median=7
+1,3,7,8,9,10->
+median=7+8/2=7.5
+
+mode:
+3,7,7,2,2,7,2,8
+mode=7,2

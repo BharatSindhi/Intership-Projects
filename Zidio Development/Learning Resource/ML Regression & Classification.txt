@@ -1,0 +1,140 @@
+##Regression Algorithms
+Simple Linear:
+Y=mX+c
+
+Multi Linear:
+Y=m1X1+m2X2+...+mnXn+c
+Multicollinearity
+Residual Confounding
+Overfitting
+
+Polynomial:
+Y=m1X+m2X^2+m3X^3+...+mnX^n+c
+
+SVR:
+f(x)=wx+b
+w=weight vector(slope)
+b=bias(intercept)
+
+Decision Tree:
+Entropy:
+high entropy-the data is very mixed(high disorder)
+low entropy-the data is mostly pure(low disorder)
+S=-p1log2(p1)-p2log2(p2)
+p1=proportion of class 1
+p2=proportion of class 2
+14 samples
+positive-9
+negative-5
+weather=sunny(5 samples:2 yes, 3 no)
+Weather=Rainy(5 samples:3 yes, 2 no)
+Weather= overcast(4 samples:all yes)
+
+Entropy(S) for the entire dataset=-9/14log2(9/14)- 5/14log2(5/14)=0.94 
+Entropy(S) for Sunny= -2/5log2(2/5)-3/5log2(3/5)= 0.971
+Entropy(S) for Rainy= -3/5log2(3/5)-2/5log2(2/5)= 0.971
+
+IG(Information Gain)
+measures the reduction in entropy or impurity caused by splitting a dataset based on a feature.
+Parameters:criterion, max_depth, min_sample_split, min_sample_leaf, max_features
+
+Random forest:
+An ensemble method that combines the decision trees to produce more accurate and stable results.
+Used to predict continuous values.
+
+##Classification Algorithms:
+Logistic Regression:
+Used in binary classification problems where the outcomes is either 0 or 1, Yes/No, Pass/Fail.
+Ex: spam detection, disease prediction.
+Sigmoid Function:
+f(x)=1/1+e-x
+x=m1x1+m2x2+....+mnxn+c
+Types of Logistic Reg
+1.Binary LR
+2.Multinomial LR
+3.Ordinal LR
+
+KNN:
+This is a non-parametric and instance based (lazy) learning algorithm
+No explicit training phase(stores the entire dataset)
+Predictions are made based on the closest training examples in the feature space.
+
+SVM(Classification):
+It tries to find the best boundary(hyperplane) that separates data points of different classes in a feature space.
+1.Finds the hyperplane that maximizes the margin between the closest data point of different classes. These are called the Support Vectors.
+Hyperplane is:
+w.x+b=0
+f(x)=sign(w.r+b)
+
+Decision Tree:
+Entropy(S)=0(pure set)
+1=Max impurity
+
+       Age
+   <=30  >30
+   No      Yes
+            Income
+          High    Low
+         No        Yes
+
+Random Forest Classifier:
+
+XG Boost:
+Optimized gradient boosting framework designed for speed and performance. It is a decision tree based ensemble ML algorithm that uses a boosting technique.
+
+Naive Bayes:
+Naive Bayes is a probabilistic classification algorithm based on Bayes Theorem, with the assumptions that the features are independent of each other.
+
+ARIMA
+p:Number of autoregressive terms(AR)
+d:No of differences to make the series stationary(I)
+q:Number of moving average terms
+
+RNN/LSTM
+Previous output + previous memory + current input
+
+The clouds are in the ---?  sky
+I am native to India.... I can speak fluent ----?
+
+
+AI Powered Task Management:
+from textblob import TextBlob
+#function
+def analyze_sentiment(text):
+     return TextBlob(text).sentiment.polarity
+
+df["Sentiment_Score"]=df["Feedback"].apply(analyze_sentiment)
+
+
+import numpy as np
+def allocate_task(workload,priority):
+   if workload<5:
+        return "Assign"
+   elif priority=="High":
+        return "Urgent Assign"
+   else:
+        return "Defer"
+
+from
+from sklearn RandomForestClassifier
+x=medic_records[['age','bp','heartrate','glocuse_level']]
+y=medical_records['diagnosis')
+
+X_train,X`_test,y_train,y_test=train_test_split(X,y,test_size=0.2,ranom_state=42)
+
+clf=RandomForestClassifier(n_est=100,r_s=42)
+
+clf.fit(x_train,y_train)
+
+predicted_disease=clf.predict(X_test)
+print(predicted_disease[:5])
+
+
+
+
+
+
+
+
+
+
